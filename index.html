@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>カットウヒョー｜カット表制作がすぐに終わる</title>
+  <meta name="description" content="カット表作成をもっと簡単に。AI搭載のクラウドツール『カットウヒョー』" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="#top" aria-label="カットウヒョー">
+      <img class="brand__img" src="assets/logo.png" alt="カットウヒョー" />
+    </a>
+
+    <!-- requested: text links should be right-aligned -->
+    <nav class="nav" aria-label="グローバルナビ">
+      <a class="nav__link" href="https://lp.cut-panther.com/feature/" target="_blank" rel="noopener">機能</a>
+      <a class="nav__link" href="https://lp.cut-panther.com/price/" target="_blank" rel="noopener">料金プラン</a>
+      <a class="nav__link" href="https://lp.cut-panther.com/faq/" target="_blank" rel="noopener">よくある質問</a>
+    </nav>
+
+    <div class="header__ctas">
+      <a class="btn btn--dark" href="https://lp.cut-panther.com/contact/" target="_blank" rel="noopener"><span class="btn__icon" aria-hidden="true">✉</span>お問い合わせ</a>
+      <a class="btn btn--primary" href="https://cut-panther.com/register/create" target="_blank" rel="noopener">無料で使ってみる</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero: use provided reference image (single image KV) -->
+  <section class="hero">
+    <div class="container container--hero">
+      <div class="heroWrap">
+        <div class="heroCtas" aria-label="ファーストビューCTA">
+          <a class="btn btn--primary btn--lg" href="https://cut-panther.com/register/create" target="_blank" rel="noopener">無料で使ってみる</a>
+          <a class="btn btn--dark btn--lg" href="https://lp.cut-panther.com/contact/" target="_blank" rel="noopener"><span class="btn__icon" aria-hidden="true">✉</span>お問い合わせ</a>
+        </div>
+        <!-- PC only scroll indicator (same height as CTAs, centered) -->
+        <div class="scrollIndicator" aria-hidden="true">
+          <span class="scrollIndicator__label">SCROLL</span>
+          <span class="scrollIndicator__arrow"></span>
+        </div>
+        <picture>
+          <source media="(max-width: 520px)" srcset="assets/hero_ref_sp.png" />
+          <img class="hero__image" src="assets/hero_ref.png" alt="カット表制作がすぐに終わる" loading="eager" />
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1 minute -->
+  <section class="section section--video">
+    <div class="container">
+      <h2 class="sectionTitle">1分でわかるカットウヒョー</h2>
+      <div class="videoCard">
+        <div class="video">
+          <iframe
+            src="https://www.youtube.com/embed/ViNhVODxMPs?rel=0"
+            title="1分でわかるカットウヒョー"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pill Links -->
+  <section class="section section--pills">
+    <div class="container">
+      <div class="pillRow">
+        <a class="pillLink" href="https://lp.cut-panther.com/feature/" target="_blank" rel="noopener">機能 <span class="pillLink__arrow">→</span></a>
+        <a class="pillLink" href="https://lp.cut-panther.com/price/" target="_blank" rel="noopener">料金プラン <span class="pillLink__arrow">→</span></a>
+        <a class="pillLink" href="https://lp.cut-panther.com/faq/" target="_blank" rel="noopener">よくある質問 <span class="pillLink__arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <img class="footer__logo" src="assets/logo.png" alt="カットウヒョー" />
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
